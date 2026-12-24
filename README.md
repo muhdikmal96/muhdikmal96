@@ -23,7 +23,7 @@ Prior experience: **Diploma in Computer Science (CS110)** at UiTM Jasin (**CGPA 
 - **Web & Front-End:** HTML5, CSS3, JavaScript (ES6+), React, Vite, Tailwind CSS, Alpine.js, Laravel Blade, Bootstrap 5
 - **Back-End & Enterprise:** PHP 8.2+, Laravel 12, Java 17 (Jakarta EE), Python
 - **Databases & Tooling:** PostgreSQL, Oracle Database, MySQL, Git & GitHub, Docker, AWS S3, Sentry
-- **Testing & Workflow:** PHPUnit, Black-Box Testing, UI/HCI Design, AI-Assisted Development (Cursor, Copilot, Claude)
+- **Testing & Workflow:** PHPUnit, Black-Box Testing, UI/HCI Design, AI-Assisted Development (Claude, Antigravity, Codex)
 
 ---
 
