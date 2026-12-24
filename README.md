@@ -29,6 +29,7 @@ Prior experience: **Diploma in Computer Science (CS110)** at UiTM Jasin (**CGPA 
 
 ### Connect
 
+- **Portfolio:** [e-portfolio-seven-sigma.vercel.app](https://e-portfolio-seven-sigma.vercel.app)
 - **Email:** muhdikmal0425@gmail.com
 - **Phone / WhatsApp:** +60 19-437 4069
 - **Location:** Melaka, Malaysia (Open to relocation & hybrid)
