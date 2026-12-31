@@ -3,7 +3,7 @@
 Final-year **Information Systems Engineering (CS266)** student at **UiTM Cawangan Melaka, Kampus Jasin**.
 Seeking a **20-week IT / Software Engineering / QA Internship** (**15 February 2027 – 2 July 2027**).
 
-Prior experience: **Diploma in Computer Science (CS110)** at UiTM Jasin with a 5.5-month industrial training placement at **Teaching Factory UTeM (TF UTeM)**, where I built the **Drone Training Evaluation System (DTES)** in PHP & MySQL.
+Prior experience: **Diploma in Computer Science (CS110)** at UiTM Jasin with a 6-month industrial training placement at **Teaching Factory UTeM (TF UTeM)**, where I built the **Drone Training Evaluation System (DTES)** in PHP & MySQL.
 
 ---
 
